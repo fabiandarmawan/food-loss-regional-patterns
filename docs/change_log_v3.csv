@@ -1,0 +1,7 @@
+Step,Description,Rows_Before,Rows_After,Reason
+1,Raw Data Acquisition,0,5403013,Downloaded FAO SDG 12.3.1a (3,800 rows) and FAOSTAT Food Balance Sheets (5,399,213 rows) into data/raw/.
+2,2024 Data Exclusion,5403013,5400137,Removed 2,876 rows corresponding to year 2024 to strictly adhere to the agreed 2015-2023 period.
+3,Stream 1 Extraction (Percent),3800,342,Extracted FAO SDG AG_FLS_PCT series (Total commodity group only, 2015-2023) into stream1_loss_percent_v3.csv.
+4,Stream 1 Extraction (Index),3800,342,Extracted FAO SDG AG_FLS_INDEX series (Total commodity group only, 2015-2023) into stream1_loss_index_v3.csv.
+5,Stream 2 Extraction (V4 Tonnages),5399213,1933,Extracted V4 national absolute loss tonnages (Element 5123, 2015-2023) into stream2_v4_losses_v3.csv.
+6,Auxiliary Tables Generation,2275,2275,Generated flag_shares_v3.csv and commodity_gaps_v3.csv to support findings and data quality audit.

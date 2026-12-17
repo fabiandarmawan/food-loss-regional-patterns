@@ -1,0 +1,2284 @@
+Region_Country,Year,Commodity_Group,Food_Loss_Value,Unit,Source,Flag
+World,2015,Cereals & Pulses,8.5,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2015,Fruits & Vegetables,23.2,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2015,"Roots, Tubers & Oil-Bearing Crops",12.6,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2015,Meat & Animals Products,13.9,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2015,Total,13.0,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2016,Cereals & Pulses,8.2,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2016,Fruits & Vegetables,22.8,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2016,"Roots, Tubers & Oil-Bearing Crops",12.3,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2016,Meat & Animals Products,13.7,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2016,Total,12.8,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2017,Cereals & Pulses,8.3,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2017,Fruits & Vegetables,22.4,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2017,"Roots, Tubers & Oil-Bearing Crops",12.3,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2017,Meat & Animals Products,13.8,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2017,Total,12.8,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2018,Cereals & Pulses,8.5,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2018,Fruits & Vegetables,24.1,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2018,"Roots, Tubers & Oil-Bearing Crops",12.4,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2018,Meat & Animals Products,13.9,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2018,Total,13.1,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2019,Cereals & Pulses,8.5,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2019,Fruits & Vegetables,25.4,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2019,"Roots, Tubers & Oil-Bearing Crops",12.3,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2019,Meat & Animals Products,14.0,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2019,Total,13.3,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2020,Cereals & Pulses,8.4,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2020,Fruits & Vegetables,25.4,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2020,"Roots, Tubers & Oil-Bearing Crops",12.3,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2020,Meat & Animals Products,14.0,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2020,Total,13.3,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2021,Cereals & Pulses,8.4,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2021,Fruits & Vegetables,25.4,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2021,"Roots, Tubers & Oil-Bearing Crops",12.3,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2021,Meat & Animals Products,14.0,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2021,Total,13.3,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2022,Cereals & Pulses,8.4,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2022,Fruits & Vegetables,25.4,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2022,"Roots, Tubers & Oil-Bearing Crops",12.3,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2022,Meat & Animals Products,14.0,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2022,Total,13.2,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2023,Cereals & Pulses,8.4,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2023,Fruits & Vegetables,25.4,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2023,"Roots, Tubers & Oil-Bearing Crops",12.3,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2023,Meat & Animals Products,14.0,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2023,Total,13.3,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2024,Cereals & Pulses,8.4,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2024,Fruits & Vegetables,26.4,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2024,"Roots, Tubers & Oil-Bearing Crops",12.2,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2024,Meat & Animals Products,14.1,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+World,2024,Total,13.4,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Southern Europe,2015,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2015,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2015,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2015,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2015,Total,6.9,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Southern Europe,2016,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2016,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2016,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2016,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2016,Total,6.8,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Southern Europe,2017,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2017,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2017,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2017,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2017,Total,6.8,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Southern Europe,2018,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2018,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2018,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2018,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2018,Total,7.0,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Southern Europe,2019,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2019,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2019,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2019,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2019,Total,7.2,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Southern Europe,2020,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2020,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2020,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2020,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2020,Total,7.2,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Southern Europe,2021,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2021,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2021,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2021,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2021,Total,7.2,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Southern Europe,2022,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2022,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2022,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2022,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2022,Total,7.2,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Southern Europe,2023,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2023,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2023,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2023,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2023,Total,7.2,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Southern Europe,2024,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2024,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2024,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2024,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Southern Europe,2024,Total,7.3,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Europe,2015,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2015,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2015,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2015,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2015,Total,6.3,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Europe,2016,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2016,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2016,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2016,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2016,Total,6.0,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Europe,2017,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2017,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2017,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2017,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2017,Total,6.1,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Europe,2018,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2018,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2018,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2018,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2018,Total,6.3,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Europe,2019,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2019,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2019,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2019,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2019,Total,6.4,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Europe,2020,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2020,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2020,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2020,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2020,Total,6.3,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Europe,2021,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2021,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2021,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2021,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2021,Total,6.3,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Europe,2022,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2022,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2022,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2022,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2022,Total,6.3,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Europe,2023,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2023,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2023,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2023,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2023,Total,6.3,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Europe,2024,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2024,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2024,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2024,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Europe,2024,Total,6.4,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Eastern Europe,2015,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2015,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2015,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2015,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2015,Total,4.5,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Eastern Europe,2016,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2016,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2016,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2016,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2016,Total,4.3,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Eastern Europe,2017,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2017,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2017,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2017,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2017,Total,4.2,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Eastern Europe,2018,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2018,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2018,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2018,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2018,Total,4.6,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Eastern Europe,2019,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2019,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2019,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2019,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2019,Total,4.8,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Eastern Europe,2020,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2020,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2020,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2020,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2020,Total,4.6,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Eastern Europe,2021,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2021,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2021,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2021,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2021,Total,4.7,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Eastern Europe,2022,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2022,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2022,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2022,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2022,Total,4.6,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Eastern Europe,2023,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2023,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2023,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2023,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2023,Total,4.6,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Eastern Europe,2024,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2024,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2024,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2024,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Eastern Europe,2024,Total,4.7,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Northern Europe,2015,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2015,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2015,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2015,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2015,Total,10.8,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Northern Europe,2016,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2016,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2016,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2016,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2016,Total,9.8,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Northern Europe,2017,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2017,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2017,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2017,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2017,Total,9.8,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Northern Europe,2018,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2018,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2018,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2018,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2018,Total,9.9,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Northern Europe,2019,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2019,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2019,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2019,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2019,Total,9.8,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Northern Europe,2020,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2020,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2020,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2020,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2020,Total,9.9,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Northern Europe,2021,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2021,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2021,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2021,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2021,Total,9.9,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Northern Europe,2022,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2022,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2022,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2022,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2022,Total,9.9,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Northern Europe,2023,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2023,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2023,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2023,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2023,Total,9.9,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Northern Europe,2024,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2024,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2024,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2024,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern Europe,2024,Total,9.7,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Western Europe,2015,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2015,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2015,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2015,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2015,Total,6.3,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Western Europe,2016,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2016,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2016,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2016,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2016,Total,6.2,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Western Europe,2017,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2017,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2017,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2017,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2017,Total,6.5,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Western Europe,2018,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2018,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2018,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2018,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2018,Total,6.6,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Western Europe,2019,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2019,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2019,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2019,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2019,Total,6.5,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Western Europe,2020,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2020,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2020,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2020,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2020,Total,6.5,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Western Europe,2021,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2021,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2021,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2021,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2021,Total,6.5,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Western Europe,2022,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2022,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2022,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2022,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2022,Total,6.5,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Western Europe,2023,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2023,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2023,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2023,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2023,Total,6.5,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Western Europe,2024,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2024,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2024,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2024,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Western Europe,2024,Total,6.6,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Northern America and Europe,2015,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2015,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2015,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2015,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2015,Total,9.4,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Northern America and Europe,2016,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2016,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2016,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2016,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2016,Total,9.3,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Northern America and Europe,2017,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2017,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2017,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2017,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2017,Total,9.5,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Northern America and Europe,2018,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2018,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2018,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2018,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2018,Total,9.8,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Northern America and Europe,2019,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2019,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2019,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2019,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2019,Total,9.9,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Northern America and Europe,2020,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2020,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2020,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2020,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2020,Total,10.0,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Northern America and Europe,2021,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2021,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2021,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2021,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2021,Total,10.0,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Northern America and Europe,2022,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2022,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2022,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2022,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2022,Total,10.0,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Northern America and Europe,2023,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2023,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2023,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2023,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2023,Total,10.0,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Northern America and Europe,2024,Cereals & Pulses,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2024,Fruits & Vegetables,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2024,"Roots, Tubers & Oil-Bearing Crops",,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2024,Meat & Animals Products,,Percent,FAO SDG 12.3.1a Food Loss Percentage,Missing value
+Northern America and Europe,2024,Total,10.2,Percent,FAO SDG 12.3.1a Food Loss Percentage,Official value
+Czechia,2015,Cereals - Excluding Beer,93.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2016,Cereals - Excluding Beer,105.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2017,Cereals - Excluding Beer,86.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2018,Cereals - Excluding Beer,79.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2019,Cereals - Excluding Beer,97.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2020,Cereals - Excluding Beer,105.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2021,Cereals - Excluding Beer,107.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2022,Cereals - Excluding Beer,97.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2023,Cereals - Excluding Beer,96.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2015,Cereals - Excluding Beer,168.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2016,Cereals - Excluding Beer,148.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2017,Cereals - Excluding Beer,119.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2018,Cereals - Excluding Beer,246.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2019,Cereals - Excluding Beer,124.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2020,Cereals - Excluding Beer,115.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2021,Cereals - Excluding Beer,84.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2022,Cereals - Excluding Beer,134.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2023,Cereals - Excluding Beer,76.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2015,Cereals - Excluding Beer,1014.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2016,Cereals - Excluding Beer,1085.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2017,Cereals - Excluding Beer,1178.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2018,Cereals - Excluding Beer,983.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2019,Cereals - Excluding Beer,1393.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2020,Cereals - Excluding Beer,1612.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2021,Cereals - Excluding Beer,1559.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2022,Cereals - Excluding Beer,1627.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2023,Cereals - Excluding Beer,1368.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2015,Cereals - Excluding Beer,102.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2016,Cereals - Excluding Beer,153.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2017,Cereals - Excluding Beer,102.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2018,Cereals - Excluding Beer,131.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2019,Cereals - Excluding Beer,127.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2020,Cereals - Excluding Beer,134.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2021,Cereals - Excluding Beer,131.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2022,Cereals - Excluding Beer,111.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2023,Cereals - Excluding Beer,130.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2015,Wheat and products,36.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2016,Wheat and products,37.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2017,Wheat and products,32.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2018,Wheat and products,30.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,Wheat and products,33.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2020,Wheat and products,34.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2021,Wheat and products,34.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2022,Wheat and products,36.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2023,Wheat and products,37.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,Wheat and products,26.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,Wheat and products,24.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,Wheat and products,16.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,Wheat and products,21.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,Wheat and products,25.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,Wheat and products,20.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,Wheat and products,26.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,Wheat and products,56.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,Wheat and products,27.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,Wheat and products,330.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,Wheat and products,325.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,Wheat and products,370.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,Wheat and products,295.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Wheat and products,568.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,Wheat and products,585.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,Wheat and products,546.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,Wheat and products,566.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,Wheat and products,461.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2015,Wheat and products,35.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2016,Wheat and products,45.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2017,Wheat and products,30.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2018,Wheat and products,35.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,Wheat and products,34.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2020,Wheat and products,37.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2021,Wheat and products,35.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2022,Wheat and products,37.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2023,Wheat and products,44.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,Rice and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,Rice and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,Rice and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,Rice and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,Rice and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,Rice and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,Rice and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,Rice and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,Rice and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,Rice and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,Rice and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Rice and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2015,Barley and products,14.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2016,Barley and products,13.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2017,Barley and products,12.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2018,Barley and products,11.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,Barley and products,12.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2020,Barley and products,13.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2021,Barley and products,12.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2022,Barley and products,13.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2023,Barley and products,12.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,Barley and products,16.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,Barley and products,16.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,Barley and products,15.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,Barley and products,12.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,Barley and products,12.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,Barley and products,7.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,Barley and products,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,Barley and products,12.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,Barley and products,7.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2015,Barley and products,10.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2016,Barley and products,8.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2017,Barley and products,8.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2018,Barley and products,8.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,Barley and products,10.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2020,Barley and products,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2021,Barley and products,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2022,Barley and products,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2023,Barley and products,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,Barley and products,89.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,Barley and products,103.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,Barley and products,114.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,Barley and products,97.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Barley and products,188.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,Barley and products,188.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,Barley and products,167.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,Barley and products,143.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,Barley and products,102.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2015,Maize and products,27.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2016,Maize and products,39.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2017,Maize and products,27.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2018,Maize and products,22.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,Maize and products,34.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2020,Maize and products,40.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2021,Maize and products,44.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2022,Maize and products,31.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2023,Maize and products,30.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2015,Maize and products,52.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2016,Maize and products,95.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,Maize and products,118.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2017,Maize and products,59.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,Maize and products,102.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2018,Maize and products,84.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,Maize and products,84.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,Maize and products,79.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,Maize and products,196.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2020,Maize and products,87.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,Maize and products,80.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2021,Maize and products,87.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,Maize and products,81.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2022,Maize and products,67.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,Maize and products,46.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2023,Maize and products,79.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,Maize and products,61.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,Maize and products,35.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,Maize and products,111.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,Maize and products,152.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,Maize and products,141.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,Maize and products,135.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Maize and products,150.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,Maize and products,250.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,Maize and products,288.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,Maize and products,421.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,Maize and products,320.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2015,Rye and products,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2016,Rye and products,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2017,Rye and products,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2018,Rye and products,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,Rye and products,7.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2020,Rye and products,7.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2021,Rye and products,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2022,Rye and products,6.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2023,Rye and products,6.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,Rye and products,70.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,Rye and products,77.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,Rye and products,80.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,Rye and products,65.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Rye and products,82.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,Rye and products,98.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,Rye and products,84.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,Rye and products,79.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,Rye and products,85.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2015,Rye and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2016,Rye and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2017,Rye and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2018,Rye and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,Rye and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2020,Rye and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2021,Rye and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2022,Rye and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2023,Rye and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,Rye and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,Rye and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,Rye and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,Rye and products,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,Rye and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,Rye and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,Rye and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,Rye and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,Rye and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2015,Oats,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2016,Oats,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2017,Oats,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2018,Oats,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,Oats,121.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,Oats,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,Oats,132.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2020,Oats,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,Oats,151.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2021,Oats,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,Oats,129.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2022,Oats,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Oats,121.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2023,Oats,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,Oats,163.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,Oats,164.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,Oats,150.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,Oats,151.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2015,Oats,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2016,Oats,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2017,Oats,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2018,Oats,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,Oats,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2020,Oats,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2021,Oats,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2022,Oats,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2023,Oats,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,Oats,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,Oats,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,Oats,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,Oats,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,Oats,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,Oats,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,Oats,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,Oats,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,Oats,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,Millet and products,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,Millet and products,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,Millet and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,Millet and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2015,Millet and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Millet and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2016,Millet and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,Millet and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2017,Millet and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,Millet and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2018,Millet and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,Millet and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,Millet and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,Millet and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2020,Millet and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2021,Millet and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2022,Millet and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2023,Millet and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2015,Millet and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2016,Millet and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2017,Millet and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2018,Millet and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,Millet and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2020,Millet and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2021,Millet and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2022,Millet and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2023,Millet and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,Millet and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,Millet and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,Millet and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,Millet and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,Millet and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,Millet and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,Sorghum and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,Millet and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,Sorghum and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,Millet and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,Sorghum and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,Millet and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,Sorghum and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Sorghum and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,Sorghum and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,Sorghum and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2015,Sorghum and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,Sorghum and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2016,Sorghum and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,Sorghum and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2017,Sorghum and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2018,Sorghum and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,Sorghum and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2020,Sorghum and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2021,Sorghum and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2022,Sorghum and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2023,Sorghum and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2015,Sorghum and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2016,Sorghum and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2017,Sorghum and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2018,Sorghum and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,Sorghum and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2020,Sorghum and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2021,Sorghum and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2022,Sorghum and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2023,Sorghum and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,Sorghum and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,Sorghum and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,"Cereals, other",291.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,Sorghum and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,"Cereals, other",293.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,Sorghum and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,"Cereals, other",320.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,Sorghum and products,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,"Cereals, other",261.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,Sorghum and products,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,"Cereals, other",283.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,Sorghum and products,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,"Cereals, other",327.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,Sorghum and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,"Cereals, other",309.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2015,"Cereals, other",10.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,Sorghum and products,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,"Cereals, other",267.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2016,"Cereals, other",10.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,"Cereals, other",248.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2017,"Cereals, other",9.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2018,"Cereals, other",8.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,"Cereals, other",10.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2020,"Cereals, other",11.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2021,"Cereals, other",10.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2022,"Cereals, other",10.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2023,"Cereals, other",10.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2015,"Cereals, other",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2016,"Cereals, other",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2017,"Cereals, other",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,"Cereals, other",4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2018,"Cereals, other",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,"Cereals, other",4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,"Cereals, other",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,"Cereals, other",3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2020,"Cereals, other",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,"Cereals, other",11.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2021,"Cereals, other",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,"Cereals, other",3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2022,"Cereals, other",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,"Cereals, other",3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2023,"Cereals, other",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,"Cereals, other",3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,"Cereals, other",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,"Cereals, other",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,Starchy Roots,413.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2016,Starchy Roots,628.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2017,Starchy Roots,662.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2018,Starchy Roots,365.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2019,Starchy Roots,436.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2020,Starchy Roots,520.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2021,Starchy Roots,453.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2015,Starchy Roots,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2022,Starchy Roots,394.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2016,Starchy Roots,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2023,Starchy Roots,363.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2017,Starchy Roots,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2018,Starchy Roots,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2019,Starchy Roots,141.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2020,Starchy Roots,152.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2021,Starchy Roots,142.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2022,Starchy Roots,143.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2023,Starchy Roots,129.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2015,Starchy Roots,11.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2016,Starchy Roots,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2017,Starchy Roots,11.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2018,Starchy Roots,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2019,Starchy Roots,6.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2020,Starchy Roots,7.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2021,Starchy Roots,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2022,Starchy Roots,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2023,Starchy Roots,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2015,Starchy Roots,14.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2016,Starchy Roots,13.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2017,Starchy Roots,12.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2018,Starchy Roots,10.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2019,Starchy Roots,9.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2020,Starchy Roots,8.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2021,Starchy Roots,8.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2022,Starchy Roots,7.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2023,Starchy Roots,7.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2015,Potatoes and products,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2016,Potatoes and products,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2017,Potatoes and products,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2018,Potatoes and products,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,Potatoes and products,141.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2020,Potatoes and products,152.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2021,Potatoes and products,142.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2022,Potatoes and products,143.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2023,Potatoes and products,129.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,Potatoes and products,413.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,Potatoes and products,628.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,Potatoes and products,662.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,Potatoes and products,365.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Potatoes and products,436.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,Potatoes and products,520.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,Potatoes and products,453.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,Potatoes and products,394.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,Potatoes and products,363.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2015,Potatoes and products,11.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2016,Potatoes and products,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2017,Potatoes and products,11.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2018,Potatoes and products,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,Potatoes and products,6.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2020,Potatoes and products,7.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2021,Potatoes and products,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2022,Potatoes and products,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2023,Potatoes and products,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,Potatoes and products,14.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,Potatoes and products,13.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,Potatoes and products,12.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,Potatoes and products,10.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,Potatoes and products,9.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,Potatoes and products,8.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,Potatoes and products,8.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,Potatoes and products,7.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,Potatoes and products,7.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,"Roots, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,"Roots, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,"Roots, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,"Roots, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,"Roots, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,"Roots, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,"Roots, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,"Roots, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,"Roots, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2015,Sugar Crops,184.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2016,Sugar Crops,222.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2017,Sugar Crops,237.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2015,Sugar Crops,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2018,Sugar Crops,200.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2016,Sugar Crops,14.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2019,Sugar Crops,194.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2017,Sugar Crops,15.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2020,Sugar Crops,196.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2018,Sugar Crops,15.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2021,Sugar Crops,227.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2019,Sugar Crops,12.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2022,Sugar Crops,223.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2020,Sugar Crops,12.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2023,Sugar Crops,214.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2021,Sugar Crops,14.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2022,Sugar Crops,13.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2023,Sugar Crops,15.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2015,Sugar Crops,65.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2016,Sugar Crops,81.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2017,Sugar Crops,66.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2018,Sugar Crops,71.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2019,Sugar Crops,67.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2020,Sugar Crops,68.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2021,Sugar Crops,73.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2022,Sugar Crops,59.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2023,Sugar Crops,76.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2015,Sugar Crops,46.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2016,Sugar Crops,56.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2017,Sugar Crops,54.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2018,Sugar Crops,48.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2019,Sugar Crops,42.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2020,Sugar Crops,40.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2021,Sugar Crops,34.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2022,Sugar Crops,25.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2023,Sugar Crops,46.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2015,Sugar beet,184.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2016,Sugar beet,222.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2017,Sugar beet,237.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2018,Sugar beet,200.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,Sugar beet,194.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2020,Sugar beet,196.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2021,Sugar beet,227.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2022,Sugar beet,223.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2023,Sugar beet,214.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2015,Sugar beet,65.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2016,Sugar beet,81.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2017,Sugar beet,66.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2018,Sugar beet,71.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,Sugar beet,67.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2020,Sugar beet,68.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2021,Sugar beet,73.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2022,Sugar beet,59.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2023,Sugar beet,76.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,Sugar beet,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,Sugar beet,14.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,Sugar beet,15.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,Sugar beet,15.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Sugar beet,12.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,Sugar beet,12.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,Sugar beet,14.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,Sugar beet,13.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,Sugar beet,15.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2015,Sugar & Sweeteners,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2016,Sugar & Sweeteners,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2017,Sugar & Sweeteners,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2018,Sugar & Sweeteners,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2019,Sugar & Sweeteners,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2020,Sugar & Sweeteners,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2021,Sugar & Sweeteners,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2022,Sugar & Sweeteners,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2023,Sugar & Sweeteners,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2015,Sugar beet,46.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,Sugar beet,56.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,Sugar beet,54.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,Sugar beet,48.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,Sugar beet,42.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,Sugar beet,40.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,Sugar beet,34.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,Sugar beet,25.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,Sugar beet,46.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2015,Sugar & Sweeteners,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2016,Sugar & Sweeteners,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2017,Sugar & Sweeteners,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2018,Sugar & Sweeteners,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2019,Sugar & Sweeteners,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2020,Sugar & Sweeteners,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2021,Sugar & Sweeteners,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2022,Sugar & Sweeteners,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2023,Sugar & Sweeteners,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2015,Sugar & Sweeteners,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2016,Sugar & Sweeteners,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2017,Sugar & Sweeteners,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2018,Sugar & Sweeteners,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2019,Sugar & Sweeteners,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2020,Sugar & Sweeteners,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2021,Sugar & Sweeteners,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2022,Sugar & Sweeteners,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2023,Sugar & Sweeteners,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2015,Sugar & Sweeteners,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2016,Sugar & Sweeteners,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2017,Sugar & Sweeteners,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2018,Sugar & Sweeteners,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2019,Sugar & Sweeteners,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2020,Sugar & Sweeteners,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2021,Sugar & Sweeteners,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2022,Sugar & Sweeteners,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2023,Sugar & Sweeteners,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2015,Honey,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2016,Honey,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2017,Honey,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2018,Honey,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,Honey,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2020,Honey,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2021,Honey,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2022,Honey,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2023,Honey,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2015,Honey,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2016,Honey,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2017,Honey,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2018,Honey,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,Honey,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2020,Honey,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2021,Honey,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2022,Honey,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2023,Honey,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,Honey,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,Honey,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,Honey,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,Honey,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Honey,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,Honey,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,Honey,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,Honey,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,Honey,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,Honey,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,Honey,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,Honey,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,Honey,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,Honey,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,Honey,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,Honey,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,Honey,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,Honey,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2015,Pulses,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2016,Pulses,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2017,Pulses,6.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2018,Pulses,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2019,Pulses,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2020,Pulses,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2021,Pulses,6.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2022,Pulses,7.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2023,Pulses,6.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2015,Pulses,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2016,Pulses,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2017,Pulses,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2018,Pulses,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2019,Pulses,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2020,Pulses,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2021,Pulses,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2022,Pulses,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2023,Pulses,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2015,Pulses,15.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2016,Pulses,14.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2017,Pulses,16.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2018,Pulses,18.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2019,Pulses,9.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2020,Pulses,13.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2021,Pulses,14.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2022,Pulses,19.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2023,Pulses,18.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2015,Pulses,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2016,Pulses,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2017,Pulses,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2018,Pulses,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2019,Pulses,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2020,Pulses,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2021,Pulses,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2022,Pulses,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2023,Pulses,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2015,Beans,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2016,Beans,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2017,Beans,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2018,Beans,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,Beans,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2020,Beans,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2021,Beans,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2022,Beans,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2023,Beans,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2015,Beans,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2016,Beans,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2017,Beans,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2018,Beans,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,Beans,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2020,Beans,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2021,Beans,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2022,Beans,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2023,Beans,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,Beans,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,Beans,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,Beans,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,Beans,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Beans,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,Beans,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,Beans,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,Beans,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,Beans,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,Beans,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,Beans,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,Beans,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,Beans,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,Beans,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,Beans,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,Beans,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,Beans,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,Beans,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2015,Peas,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2016,Peas,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2017,Peas,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2018,Peas,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,Peas,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2020,Peas,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2021,Peas,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2022,Peas,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2023,Peas,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2015,Peas,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2016,Peas,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2017,Peas,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2018,Peas,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,Peas,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2020,Peas,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2021,Peas,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2022,Peas,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2023,Peas,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,Peas,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,Peas,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,Peas,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,Peas,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Peas,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,Peas,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,Peas,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,Peas,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,Peas,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,Peas,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,Peas,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,Peas,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,Peas,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,Peas,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,Peas,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,Peas,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,Peas,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,Peas,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2015,"Pulses, Other and products",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2016,"Pulses, Other and products",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2017,"Pulses, Other and products",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2018,"Pulses, Other and products",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,"Pulses, Other and products",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2020,"Pulses, Other and products",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2021,"Pulses, Other and products",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2022,"Pulses, Other and products",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2023,"Pulses, Other and products",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2015,"Pulses, Other and products",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2016,"Pulses, Other and products",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2017,"Pulses, Other and products",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2018,"Pulses, Other and products",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,"Pulses, Other and products",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2020,"Pulses, Other and products",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2021,"Pulses, Other and products",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2022,"Pulses, Other and products",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2023,"Pulses, Other and products",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,"Pulses, Other and products",11.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,"Pulses, Other and products",9.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,"Pulses, Other and products",11.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,"Pulses, Other and products",14.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,"Pulses, Other and products",7.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,"Pulses, Other and products",11.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,"Pulses, Other and products",13.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,"Pulses, Other and products",16.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,"Pulses, Other and products",15.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,"Pulses, Other and products",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,"Pulses, Other and products",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,"Pulses, Other and products",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,"Pulses, Other and products",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,"Pulses, Other and products",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,"Pulses, Other and products",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,"Pulses, Other and products",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,"Pulses, Other and products",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,"Pulses, Other and products",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2015,Treenuts,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2016,Treenuts,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2017,Treenuts,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2018,Treenuts,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2015,Treenuts,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2019,Treenuts,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2016,Treenuts,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2020,Treenuts,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2017,Treenuts,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2021,Treenuts,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2018,Treenuts,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2022,Treenuts,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2019,Treenuts,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2023,Treenuts,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2020,Treenuts,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2021,Treenuts,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2022,Treenuts,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2023,Treenuts,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2015,Treenuts,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2016,Treenuts,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2017,Treenuts,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2018,Treenuts,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2019,Treenuts,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2020,Treenuts,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2021,Treenuts,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2022,Treenuts,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2023,Treenuts,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2015,Treenuts,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2016,Treenuts,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2017,Treenuts,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2018,Treenuts,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2019,Treenuts,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2020,Treenuts,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2021,Treenuts,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2022,Treenuts,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2023,Treenuts,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2015,Nuts and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2016,Nuts and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2017,Nuts and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2018,Nuts and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,Nuts and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2020,Nuts and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2021,Nuts and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2022,Nuts and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2023,Nuts and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2015,Nuts and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2016,Nuts and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2017,Nuts and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2018,Nuts and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,Nuts and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2020,Nuts and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2021,Nuts and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2022,Nuts and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2023,Nuts and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,Nuts and products,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,Nuts and products,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,Nuts and products,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,Nuts and products,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Nuts and products,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,Nuts and products,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,Nuts and products,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,Nuts and products,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,Nuts and products,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,Nuts and products,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,Nuts and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,Nuts and products,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,Nuts and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,Nuts and products,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,Nuts and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,Nuts and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,Nuts and products,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,Nuts and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2015,Oilcrops,32.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2016,Oilcrops,22.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2017,Oilcrops,22.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2018,Oilcrops,22.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2019,Oilcrops,25.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2020,Oilcrops,27.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2021,Oilcrops,28.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2022,Oilcrops,31.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2023,Oilcrops,32.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2015,Oilcrops,22.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2016,Oilcrops,24.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2017,Oilcrops,23.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2018,Oilcrops,28.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2019,Oilcrops,27.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2020,Oilcrops,29.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2021,Oilcrops,26.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2022,Oilcrops,28.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2023,Oilcrops,33.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2015,Oilcrops,85.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2016,Oilcrops,70.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2017,Oilcrops,88.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2018,Oilcrops,71.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2019,Oilcrops,99.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2020,Oilcrops,128.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2021,Oilcrops,139.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2022,Oilcrops,174.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2023,Oilcrops,181.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2015,Oilcrops,12.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2016,Oilcrops,15.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2017,Oilcrops,14.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2018,Oilcrops,27.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2019,Oilcrops,25.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2020,Oilcrops,28.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2021,Oilcrops,20.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2022,Oilcrops,22.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2023,Oilcrops,22.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2015,Soyabeans,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2016,Soyabeans,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2017,Soyabeans,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2018,Soyabeans,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,Soyabeans,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2020,Soyabeans,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2021,Soyabeans,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2022,Soyabeans,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2023,Soyabeans,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2015,Soyabeans,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2016,Soyabeans,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2017,Soyabeans,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2018,Soyabeans,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,Soyabeans,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2020,Soyabeans,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2021,Soyabeans,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2022,Soyabeans,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2023,Soyabeans,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,Soyabeans,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,Soyabeans,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,Soyabeans,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,Soyabeans,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Soyabeans,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,Soyabeans,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,Soyabeans,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,Soyabeans,6.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,Soyabeans,8.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,Soyabeans,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,Soyabeans,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,Soyabeans,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,Soyabeans,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,Soyabeans,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,Soyabeans,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,Soyabeans,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,Soyabeans,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,Soyabeans,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,Groundnuts,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,Groundnuts,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,Groundnuts,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,Groundnuts,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,Groundnuts,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,Groundnuts,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2015,Sunflower seed,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,Groundnuts,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2016,Sunflower seed,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,Groundnuts,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2017,Sunflower seed,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,Groundnuts,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2018,Sunflower seed,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,Sunflower seed,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2020,Sunflower seed,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2021,Sunflower seed,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2022,Sunflower seed,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2023,Sunflower seed,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2015,Sunflower seed,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2016,Sunflower seed,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2017,Sunflower seed,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2018,Sunflower seed,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,Sunflower seed,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2020,Sunflower seed,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2021,Sunflower seed,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2022,Sunflower seed,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2023,Sunflower seed,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,Sunflower seed,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,Sunflower seed,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,Sunflower seed,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,Sunflower seed,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Sunflower seed,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,Sunflower seed,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,Sunflower seed,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,Sunflower seed,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,Sunflower seed,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2015,Rape and Mustardseed,24.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2016,Rape and Mustardseed,16.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2017,Rape and Mustardseed,17.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2018,Rape and Mustardseed,17.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,Rape and Mustardseed,17.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2020,Rape and Mustardseed,18.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2021,Rape and Mustardseed,18.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2022,Rape and Mustardseed,22.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2023,Rape and Mustardseed,23.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2015,Rape and Mustardseed,20.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2016,Rape and Mustardseed,21.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2017,Rape and Mustardseed,20.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2018,Rape and Mustardseed,25.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,Rape and Mustardseed,21.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2020,Rape and Mustardseed,22.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2021,Rape and Mustardseed,19.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2022,Rape and Mustardseed,21.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2023,Rape and Mustardseed,26.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,Sunflower seed,8.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,Sunflower seed,10.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,Sunflower seed,8.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,Sunflower seed,18.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,Sunflower seed,13.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,Rape and Mustardseed,81.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,Sunflower seed,13.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,Rape and Mustardseed,67.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,Sunflower seed,8.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,Rape and Mustardseed,81.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,Sunflower seed,11.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,Rape and Mustardseed,66.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,Sunflower seed,11.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Rape and Mustardseed,95.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,Rape and Mustardseed,118.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,Rape and Mustardseed,129.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,Rape and Mustardseed,159.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,Rape and Mustardseed,162.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,Rape and Mustardseed,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,Rape and Mustardseed,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,Rape and Mustardseed,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,Rape and Mustardseed,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,Rape and Mustardseed,9.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,Rape and Mustardseed,12.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,Rape and Mustardseed,9.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,Rape and Mustardseed,9.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,Rape and Mustardseed,9.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,Cottonseed,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Cottonseed,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,Cottonseed,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,Cottonseed,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,Cottonseed,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,Cottonseed,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,Coconuts - Incl Copra,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,Coconuts - Incl Copra,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,Coconuts - Incl Copra,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,Coconuts - Incl Copra,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Coconuts - Incl Copra,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,Coconuts - Incl Copra,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,Coconuts - Incl Copra,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,Coconuts - Incl Copra,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,Coconuts - Incl Copra,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,Cottonseed,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,Cottonseed,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,Cottonseed,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,Cottonseed,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,Cottonseed,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,Cottonseed,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,Cottonseed,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,Cottonseed,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,Coconuts - Incl Copra,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,Coconuts - Incl Copra,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,Coconuts - Incl Copra,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,Coconuts - Incl Copra,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,Coconuts - Incl Copra,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,Coconuts - Incl Copra,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,Coconuts - Incl Copra,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,Coconuts - Incl Copra,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,Coconuts - Incl Copra,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,Sesame seed,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,Sesame seed,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,Sesame seed,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,Sesame seed,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Sesame seed,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,Sesame seed,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,Sesame seed,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,Sesame seed,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,Sesame seed,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,Olives (including preserved),0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,Olives (including preserved),0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Olives (including preserved),0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,Sesame seed,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,Sesame seed,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,Sesame seed,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,Sesame seed,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,Sesame seed,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,Sesame seed,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,Sesame seed,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,Sesame seed,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,Sesame seed,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2015,"Oilcrops, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2016,"Oilcrops, Other",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2017,"Oilcrops, Other",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2018,"Oilcrops, Other",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,"Oilcrops, Other",3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2020,"Oilcrops, Other",4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2021,"Oilcrops, Other",4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2022,"Oilcrops, Other",4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2023,"Oilcrops, Other",4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,Palm kernels,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2015,"Oilcrops, Other",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2016,"Oilcrops, Other",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2017,"Oilcrops, Other",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2018,"Oilcrops, Other",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,"Oilcrops, Other",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2020,"Oilcrops, Other",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2021,"Oilcrops, Other",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2022,"Oilcrops, Other",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2023,"Oilcrops, Other",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,"Oilcrops, Other",4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,"Oilcrops, Other",3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,"Oilcrops, Other",4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,"Oilcrops, Other",3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,"Oilcrops, Other",4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,"Oilcrops, Other",5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,"Oilcrops, Other",4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,"Oilcrops, Other",5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,"Oilcrops, Other",6.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,Olives (including preserved),0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Vegetable Oils,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2020,Vegetable Oils,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2015,"Oilcrops, Other",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,"Oilcrops, Other",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,"Oilcrops, Other",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,"Oilcrops, Other",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,"Oilcrops, Other",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,"Oilcrops, Other",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,"Oilcrops, Other",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,"Oilcrops, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,"Oilcrops, Other",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Soyabean Oil,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,Soyabean Oil,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Sunflowerseed Oil,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,Sunflowerseed Oil,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Rape and Mustard Oil,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,Rape and Mustard Oil,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Palmkernel Oil,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,Palmkernel Oil,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Palm Oil,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,Palm Oil,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Coconut Oil,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,Coconut Oil,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2015,Vegetables,18.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2016,Vegetables,19.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2017,Vegetables,17.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2018,Vegetables,18.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2019,Vegetables,18.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2020,Vegetables,19.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2021,Vegetables,18.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2022,Vegetables,17.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2023,Vegetables,19.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2015,Vegetables,10.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2016,Vegetables,11.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2017,Vegetables,12.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2018,Vegetables,10.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2019,Vegetables,10.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2020,Vegetables,10.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2021,Vegetables,11.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2022,Vegetables,10.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2023,Vegetables,10.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2019,"Oilcrops Oil, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,"Oilcrops Oil, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2015,Tomatoes and products,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2016,Tomatoes and products,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2017,Tomatoes and products,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2018,Tomatoes and products,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,Tomatoes and products,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2020,Tomatoes and products,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2021,Tomatoes and products,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2022,Tomatoes and products,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2023,Tomatoes and products,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2015,Tomatoes and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2016,Tomatoes and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2017,Tomatoes and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2018,Tomatoes and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,Tomatoes and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2020,Tomatoes and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2021,Tomatoes and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2022,Tomatoes and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2023,Tomatoes and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2015,Onions,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2016,Onions,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2017,Onions,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2018,Onions,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,Onions,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2020,Onions,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2021,Onions,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2022,Onions,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2023,Onions,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,Vegetables,499.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2016,Vegetables,577.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2017,Vegetables,591.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2018,Vegetables,570.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2019,Vegetables,506.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2020,Vegetables,485.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2021,Vegetables,514.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2022,Vegetables,517.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2023,Vegetables,504.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2015,Onions,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2016,Onions,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2017,Onions,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2018,Onions,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,Onions,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2020,Onions,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2021,Onions,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2022,Onions,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2023,Onions,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2015,"Vegetables, other",11.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2016,"Vegetables, other",12.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2017,"Vegetables, other",11.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2018,"Vegetables, other",11.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,"Vegetables, other",11.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2020,"Vegetables, other",12.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2021,"Vegetables, other",11.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2022,"Vegetables, other",11.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2023,"Vegetables, other",12.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,Tomatoes and products,82.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,Tomatoes and products,90.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,Tomatoes and products,93.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,Tomatoes and products,97.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Tomatoes and products,96.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,Tomatoes and products,79.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,Tomatoes and products,87.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,Tomatoes and products,84.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,Tomatoes and products,95.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,Vegetables,61.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2016,Vegetables,63.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2017,Vegetables,64.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2018,Vegetables,61.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2019,Vegetables,51.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2020,Vegetables,50.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2021,Vegetables,50.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2022,Vegetables,44.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2023,Vegetables,51.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2015,"Vegetables, other",9.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2016,"Vegetables, other",10.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2017,"Vegetables, other",10.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2018,"Vegetables, other",9.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,"Vegetables, other",9.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2020,"Vegetables, other",9.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2021,"Vegetables, other",10.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2022,"Vegetables, other",9.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2023,"Vegetables, other",9.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2015,Fruits - Excluding Wine,19.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2016,Fruits - Excluding Wine,20.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2017,Fruits - Excluding Wine,18.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2018,Fruits - Excluding Wine,19.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2019,Fruits - Excluding Wine,20.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2020,Fruits - Excluding Wine,20.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2015,Onions,63.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2021,Fruits - Excluding Wine,19.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2016,Onions,75.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2022,Fruits - Excluding Wine,19.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2017,Onions,77.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2023,Fruits - Excluding Wine,19.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2018,Onions,65.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Onions,78.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,Onions,86.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,Onions,81.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,Onions,92.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,Onions,86.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,Tomatoes and products,8.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,Tomatoes and products,7.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,Tomatoes and products,7.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,Tomatoes and products,8.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,Tomatoes and products,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,Tomatoes and products,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,Tomatoes and products,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,Tomatoes and products,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,Tomatoes and products,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2015,Fruits - Excluding Wine,25.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2016,Fruits - Excluding Wine,26.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2017,Fruits - Excluding Wine,26.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2018,Fruits - Excluding Wine,28.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2019,Fruits - Excluding Wine,24.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2020,Fruits - Excluding Wine,24.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2021,Fruits - Excluding Wine,23.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2022,Fruits - Excluding Wine,24.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2023,Fruits - Excluding Wine,23.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2015,"Vegetables, other",354.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,"Vegetables, other",412.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,"Vegetables, other",421.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,"Vegetables, other",409.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,"Vegetables, other",333.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,"Vegetables, other",320.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,"Vegetables, other",347.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,"Vegetables, other",341.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,"Vegetables, other",322.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2015,"Oranges, Mandarines",3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2016,"Oranges, Mandarines",3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2017,"Oranges, Mandarines",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2018,"Oranges, Mandarines",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,"Oranges, Mandarines",3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2020,"Oranges, Mandarines",3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2021,"Oranges, Mandarines",3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2022,"Oranges, Mandarines",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2023,"Oranges, Mandarines",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,Onions,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,Onions,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,Onions,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,Onions,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,Onions,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,Onions,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,Onions,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,Onions,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,Onions,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,"Oranges, Mandarines",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,Fruits - Excluding Wine,270.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2016,Fruits - Excluding Wine,292.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2017,Fruits - Excluding Wine,255.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2018,Fruits - Excluding Wine,333.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2019,Fruits - Excluding Wine,271.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2020,Fruits - Excluding Wine,294.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2021,Fruits - Excluding Wine,312.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2015,"Lemons, Limes and products",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,Fruits - Excluding Wine,316.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2016,"Lemons, Limes and products",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,Fruits - Excluding Wine,304.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2017,"Lemons, Limes and products",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2018,"Lemons, Limes and products",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,"Lemons, Limes and products",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2020,"Lemons, Limes and products",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2021,"Lemons, Limes and products",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2022,"Lemons, Limes and products",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2023,"Lemons, Limes and products",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,"Vegetables, other",52.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,"Vegetables, other",54.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,"Vegetables, other",55.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,"Vegetables, other",51.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,"Vegetables, other",47.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,"Vegetables, other",46.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,"Vegetables, other",46.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,"Vegetables, other",40.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,"Vegetables, other",47.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,"Lemons, Limes and products",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2015,Grapefruit and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2016,Grapefruit and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2017,Grapefruit and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2018,Grapefruit and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,Grapefruit and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2020,Grapefruit and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2021,Grapefruit and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2022,Grapefruit and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2023,Grapefruit and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,"Oranges, Mandarines",32.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,"Oranges, Mandarines",32.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,"Oranges, Mandarines",33.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,"Oranges, Mandarines",30.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,"Oranges, Mandarines",33.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,"Oranges, Mandarines",31.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,"Oranges, Mandarines",33.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,"Oranges, Mandarines",32.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,"Oranges, Mandarines",32.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,Fruits - Excluding Wine,24.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2016,Fruits - Excluding Wine,23.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2017,Fruits - Excluding Wine,21.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2018,Fruits - Excluding Wine,23.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2019,Fruits - Excluding Wine,17.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2020,Fruits - Excluding Wine,17.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2021,Fruits - Excluding Wine,19.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2022,Fruits - Excluding Wine,16.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2023,Fruits - Excluding Wine,18.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2019,Grapefruit and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2015,"Citrus, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2016,"Citrus, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2017,"Citrus, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2018,"Citrus, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,"Citrus, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2020,"Citrus, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2021,"Citrus, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2022,"Citrus, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2023,"Citrus, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,"Lemons, Limes and products",5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,"Lemons, Limes and products",5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,"Lemons, Limes and products",6.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,"Lemons, Limes and products",6.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,"Lemons, Limes and products",6.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,"Lemons, Limes and products",7.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,"Lemons, Limes and products",7.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,"Lemons, Limes and products",7.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,"Lemons, Limes and products",7.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,"Citrus, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2015,Bananas,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2016,Bananas,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2017,Bananas,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2018,Bananas,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,Bananas,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2020,Bananas,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,"Oranges, Mandarines",4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2021,Bananas,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,"Oranges, Mandarines",5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2022,Bananas,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,"Oranges, Mandarines",4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2023,Bananas,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,"Oranges, Mandarines",4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,"Oranges, Mandarines",4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,"Oranges, Mandarines",5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,"Oranges, Mandarines",5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,"Oranges, Mandarines",4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,"Oranges, Mandarines",4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,Grapefruit and products,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,Grapefruit and products,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,Grapefruit and products,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,Grapefruit and products,6.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Grapefruit and products,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,Grapefruit and products,6.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,Grapefruit and products,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,Grapefruit and products,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,Grapefruit and products,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2015,Bananas,11.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2016,Bananas,13.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2017,Bananas,13.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2018,Bananas,13.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,Bananas,12.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2020,Bananas,12.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2021,Bananas,12.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2022,Bananas,11.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2023,Bananas,11.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,"Lemons, Limes and products",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,"Lemons, Limes and products",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,"Lemons, Limes and products",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,"Lemons, Limes and products",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,"Lemons, Limes and products",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,"Lemons, Limes and products",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,"Lemons, Limes and products",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,"Lemons, Limes and products",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,"Lemons, Limes and products",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,"Citrus, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,"Citrus, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,"Citrus, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,"Citrus, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,"Citrus, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,"Citrus, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,"Citrus, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,"Citrus, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,"Citrus, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2015,Apples and products,8.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2016,Apples and products,7.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2017,Apples and products,8.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2018,Apples and products,7.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,Apples and products,7.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2020,Apples and products,8.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2021,Apples and products,7.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2022,Apples and products,7.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2023,Apples and products,7.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,Grapefruit and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,Grapefruit and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,Grapefruit and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,Grapefruit and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,Grapefruit and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,Grapefruit and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,Grapefruit and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,Grapefruit and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,Grapefruit and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,Bananas,32.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,Bananas,30.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,Bananas,45.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,Bananas,46.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Bananas,44.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,Bananas,56.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,Bananas,51.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,Bananas,47.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,Bananas,49.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2015,Apples and products,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2016,Apples and products,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2017,Apples and products,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2018,Apples and products,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,Apples and products,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2020,Apples and products,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2021,Apples and products,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2022,Apples and products,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2023,Apples and products,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2015,Pineapples and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2016,Pineapples and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2017,Pineapples and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2018,Pineapples and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,Pineapples and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2020,Pineapples and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2021,Pineapples and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2022,Pineapples and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2023,Pineapples and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,Plantains,6.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,Plantains,7.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,Plantains,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,"Citrus, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,Plantains,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Plantains,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,Plantains,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,Plantains,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,Plantains,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,Plantains,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2015,Pineapples and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2016,Pineapples and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2017,Pineapples and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2018,Pineapples and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,Pineapples and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2020,Pineapples and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2021,Pineapples and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2022,Pineapples and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2023,Pineapples and products,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,Bananas,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,Bananas,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,Bananas,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,Bananas,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,Bananas,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,Bananas,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,Bananas,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,Bananas,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,Bananas,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,Apples and products,101.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,Apples and products,114.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,Apples and products,77.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,Apples and products,127.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Apples and products,97.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,Apples and products,113.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,Apples and products,128.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,Apples and products,135.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,Apples and products,123.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2015,Grapes and products (excl wine),1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2016,Grapes and products (excl wine),3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2017,Grapes and products (excl wine),1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2018,Grapes and products (excl wine),1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,Grapes and products (excl wine),2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2020,Grapes and products (excl wine),2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2021,Grapes and products (excl wine),2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2022,Grapes and products (excl wine),2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2023,Grapes and products (excl wine),2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,Pineapples and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,Pineapples and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,Pineapples and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,Pineapples and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Pineapples and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,Pineapples and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,Pineapples and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,Pineapples and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,Pineapples and products,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2015,Grapes and products (excl wine),2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2016,Grapes and products (excl wine),2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2017,Grapes and products (excl wine),2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2018,Grapes and products (excl wine),3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,Grapes and products (excl wine),2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2020,Grapes and products (excl wine),2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2021,Grapes and products (excl wine),2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2022,Grapes and products (excl wine),2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2023,Grapes and products (excl wine),2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2015,"Fruits, other",3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2016,"Fruits, other",3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2017,"Fruits, other",3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2018,"Fruits, other",3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,"Fruits, other",3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2020,"Fruits, other",3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2021,"Fruits, other",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2022,"Fruits, other",3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2023,"Fruits, other",3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,Apples and products,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,Apples and products,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,Apples and products,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,Apples and products,6.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,Apples and products,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,Apples and products,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,Apples and products,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,Apples and products,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,Apples and products,5.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2015,"Fruits, other",8.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2016,"Fruits, other",8.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2017,"Fruits, other",8.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2018,"Fruits, other",8.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,"Fruits, other",7.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2020,"Fruits, other",6.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2021,"Fruits, other",6.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2022,"Fruits, other",6.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2023,"Fruits, other",6.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,Grapes and products (excl wine),11.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,Grapes and products (excl wine),11.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,Grapes and products (excl wine),13.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,Grapes and products (excl wine),12.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Grapes and products (excl wine),12.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,Grapes and products (excl wine),13.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,Grapes and products (excl wine),14.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,Grapes and products (excl wine),13.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,Grapes and products (excl wine),13.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,"Fruits, other",78.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,"Fruits, other",86.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,"Fruits, other",72.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,"Fruits, other",102.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,"Fruits, other",70.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,"Fruits, other",68.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,"Fruits, other",73.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,"Fruits, other",77.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,"Fruits, other",75.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,Grapes and products (excl wine),0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,Grapes and products (excl wine),0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,Grapes and products (excl wine),0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,Grapes and products (excl wine),0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,Grapes and products (excl wine),0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,Grapes and products (excl wine),0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,Grapes and products (excl wine),0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,Grapes and products (excl wine),0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,Grapes and products (excl wine),0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,"Fruits, other",10.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,"Fruits, other",9.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,"Fruits, other",9.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,"Fruits, other",9.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,"Fruits, other",3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,"Fruits, other",3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,"Fruits, other",4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,"Fruits, other",3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,"Fruits, other",3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,Spices,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2016,Spices,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2017,Spices,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2018,Spices,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2019,Spices,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2020,Spices,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2021,Spices,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2022,Spices,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2023,Spices,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2015,Pimento,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,Pimento,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,Pimento,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,Pimento,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,Pimento,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,Pimento,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,Pimento,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,Pimento,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,Pimento,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,"Spices, Other",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,"Spices, Other",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,"Spices, Other",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,"Spices, Other",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,"Spices, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,"Spices, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,"Spices, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,"Spices, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,"Spices, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,Alcoholic Beverages,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2016,Alcoholic Beverages,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2017,Alcoholic Beverages,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2018,Alcoholic Beverages,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2018,Meat,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2019,Meat,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2015,Wine,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,Wine,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,Wine,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,Wine,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2018,Meat,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2019,Meat,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2018,Bovine Meat,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,Bovine Meat,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,Meat,20.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2016,Meat,20.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2017,Meat,20.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2018,Meat,29.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2019,Meat,27.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2020,Meat,28.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2021,Meat,27.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2022,Meat,29.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2023,Meat,29.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2018,Mutton & Goat Meat,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,Mutton & Goat Meat,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2018,Bovine Meat,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,Bovine Meat,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2018,Pigmeat,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,Pigmeat,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2018,Mutton & Goat Meat,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,Mutton & Goat Meat,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2018,Poultry Meat,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,Poultry Meat,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,Mutton & Goat Meat,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,Mutton & Goat Meat,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,Mutton & Goat Meat,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,Mutton & Goat Meat,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Mutton & Goat Meat,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,Mutton & Goat Meat,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,Mutton & Goat Meat,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2018,Pigmeat,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,Mutton & Goat Meat,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,Pigmeat,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,Mutton & Goat Meat,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,Meat,15.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2016,Meat,16.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2017,Meat,17.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2018,Meat,16.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2019,Meat,17.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2020,Meat,18.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2021,Meat,19.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2022,Meat,18.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2023,Meat,20.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2018,"Meat, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,"Meat, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2018,Poultry Meat,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,Poultry Meat,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,Bovine Meat,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,Bovine Meat,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,Bovine Meat,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,Bovine Meat,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,Bovine Meat,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,Bovine Meat,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,Bovine Meat,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,Bovine Meat,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,Bovine Meat,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2015,Offals,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2016,Offals,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2017,Offals,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2018,Offals,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2019,Offals,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2020,Offals,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2021,Offals,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2022,Offals,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2023,Offals,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2015,Poultry Meat,19.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,Poultry Meat,19.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,Poultry Meat,19.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,Poultry Meat,29.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Poultry Meat,27.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,Poultry Meat,27.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2018,"Meat, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,Poultry Meat,26.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,"Meat, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,Poultry Meat,28.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,Poultry Meat,29.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,Mutton & Goat Meat,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,Mutton & Goat Meat,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2015,"Offals, Edible",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2016,"Offals, Edible",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2017,"Offals, Edible",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2018,"Offals, Edible",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,"Offals, Edible",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2020,"Offals, Edible",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2021,"Offals, Edible",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2022,"Offals, Edible",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2023,"Offals, Edible",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2015,Offals,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2016,Offals,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2017,Offals,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2018,Offals,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2019,Offals,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2020,Offals,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2021,Offals,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2022,Offals,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2023,Offals,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2015,"Meat, Other",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,"Meat, Other",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,"Meat, Other",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,"Meat, Other",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,"Meat, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,"Meat, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,"Meat, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,"Meat, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,"Meat, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,Pigmeat,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,Pigmeat,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2015,Animal fats,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2016,Animal fats,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2017,Animal fats,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2018,Animal fats,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2019,Animal fats,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2020,Animal fats,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2021,Animal fats,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2022,Animal fats,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2023,Animal fats,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2015,"Offals, Edible",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2016,"Offals, Edible",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2017,"Offals, Edible",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2018,"Offals, Edible",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,"Offals, Edible",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2020,"Offals, Edible",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2021,"Offals, Edible",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2022,"Offals, Edible",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2023,"Offals, Edible",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,Offals,13.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2016,Offals,13.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2017,Offals,14.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2018,Offals,15.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2019,Offals,14.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2020,Offals,15.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2021,Offals,15.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2022,Offals,15.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2023,Offals,14.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2015,Poultry Meat,15.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,Poultry Meat,15.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,Poultry Meat,16.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,Poultry Meat,16.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,Poultry Meat,17.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,Poultry Meat,18.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,Poultry Meat,18.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,Poultry Meat,18.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,Poultry Meat,20.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2015,Animal fats,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2016,Animal fats,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2017,Animal fats,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2018,Animal fats,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2019,Animal fats,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2020,Animal fats,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2021,Animal fats,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2022,Animal fats,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2023,Animal fats,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2015,"Offals, Edible",13.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,"Offals, Edible",13.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,"Offals, Edible",14.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,"Offals, Edible",15.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,"Offals, Edible",14.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,"Offals, Edible",15.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,"Offals, Edible",15.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,"Offals, Edible",15.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,"Offals, Edible",14.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,"Meat, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,"Meat, Other",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2015,Cream,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2016,Cream,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2017,Cream,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2018,Cream,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,Animal fats,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2016,Animal fats,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2017,Animal fats,4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2018,Animal fats,25.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2019,Animal fats,23.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2020,Animal fats,23.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2021,Animal fats,23.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2022,Animal fats,22.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2023,Animal fats,21.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2015,Offals,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2016,Offals,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2017,Offals,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2018,Offals,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2019,Offals,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2020,Offals,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2021,Offals,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2022,Offals,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2023,Offals,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2015,"Fats, Animals, Raw",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2016,"Fats, Animals, Raw",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2017,"Fats, Animals, Raw",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2018,"Fats, Animals, Raw",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,"Fats, Animals, Raw",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2020,"Fats, Animals, Raw",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2021,"Fats, Animals, Raw",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2022,"Fats, Animals, Raw",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2023,"Fats, Animals, Raw",0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2015,Cream,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2016,Cream,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2017,Cream,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2018,Cream,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,"Offals, Edible",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,"Offals, Edible",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,"Offals, Edible",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,"Offals, Edible",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,"Offals, Edible",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,"Offals, Edible",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,"Offals, Edible",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,"Offals, Edible",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,"Offals, Edible",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2015,"Fats, Animals, Raw",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2016,"Fats, Animals, Raw",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2017,"Fats, Animals, Raw",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2018,"Fats, Animals, Raw",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,"Fats, Animals, Raw",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2020,"Fats, Animals, Raw",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2021,"Fats, Animals, Raw",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2022,"Fats, Animals, Raw",3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2023,"Fats, Animals, Raw",2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,Cream,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,Cream,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,Cream,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,Cream,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,Animal fats,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2016,Animal fats,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2017,Animal fats,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2018,Animal fats,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2019,Animal fats,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2020,Animal fats,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2021,Animal fats,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2022,Animal fats,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2023,Animal fats,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2015,Eggs,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2016,Eggs,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2017,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2018,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2019,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2020,Eggs,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2021,Eggs,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2022,Eggs,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2023,Eggs,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2015,"Fats, Animals, Raw",3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,"Fats, Animals, Raw",4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,"Fats, Animals, Raw",4.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,"Fats, Animals, Raw",24.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,"Fats, Animals, Raw",23.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,"Fats, Animals, Raw",23.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,"Fats, Animals, Raw",23.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,"Fats, Animals, Raw",22.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,"Fats, Animals, Raw",21.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2015,Eggs,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2016,Eggs,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2017,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2018,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2019,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2020,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2021,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2022,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2023,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2015,Eggs,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2016,Eggs,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2017,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2018,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2020,Eggs,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2021,Eggs,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2022,Eggs,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2023,Eggs,1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,Cream,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,Cream,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,Cream,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,Cream,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2015,Eggs,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2016,Eggs,3.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2017,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2018,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2020,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2021,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2022,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2023,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2015,Milk - Excluding Butter,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2016,Milk - Excluding Butter,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2017,Milk - Excluding Butter,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2018,Milk - Excluding Butter,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2019,Milk - Excluding Butter,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2020,Milk - Excluding Butter,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2021,Milk - Excluding Butter,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2022,Milk - Excluding Butter,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2023,Milk - Excluding Butter,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2015,"Fats, Animals, Raw",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,"Fats, Animals, Raw",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,"Fats, Animals, Raw",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,"Fats, Animals, Raw",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,"Fats, Animals, Raw",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,"Fats, Animals, Raw",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,"Fats, Animals, Raw",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,"Fats, Animals, Raw",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,"Fats, Animals, Raw",1.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2016,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2017,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2018,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2019,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2020,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2021,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2022,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2023,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2015,Milk - Excluding Butter,93.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2016,Milk - Excluding Butter,94.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2017,Milk - Excluding Butter,93.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2018,Milk - Excluding Butter,96.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2019,Milk - Excluding Butter,95.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2020,Milk - Excluding Butter,99.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2021,Milk - Excluding Butter,101.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2022,Milk - Excluding Butter,102.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Czechia,2023,Milk - Excluding Butter,106.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Slovakia,2015,Milk - Excluding Butter,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2016,Milk - Excluding Butter,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2017,Milk - Excluding Butter,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2018,Milk - Excluding Butter,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2019,Milk - Excluding Butter,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2020,Milk - Excluding Butter,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2021,Milk - Excluding Butter,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2022,Milk - Excluding Butter,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Slovakia,2023,Milk - Excluding Butter,0.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2015,Milk - Excluding Butter,93.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2016,Milk - Excluding Butter,94.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2017,Milk - Excluding Butter,93.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2018,Milk - Excluding Butter,96.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2019,Milk - Excluding Butter,95.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2020,Milk - Excluding Butter,99.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2021,Milk - Excluding Butter,101.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2022,Milk - Excluding Butter,102.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Czechia,2023,Milk - Excluding Butter,106.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2015,Milk - Excluding Butter,269.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2016,Milk - Excluding Butter,269.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2017,Milk - Excluding Butter,269.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2018,Milk - Excluding Butter,278.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2019,Milk - Excluding Butter,293.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2020,Milk - Excluding Butter,298.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2021,Milk - Excluding Butter,300.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2022,Milk - Excluding Butter,306.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2023,Milk - Excluding Butter,312.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2015,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2016,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2017,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2018,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2019,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2020,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2021,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2022,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2023,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Poland,2015,Milk - Excluding Butter,269.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2016,Milk - Excluding Butter,269.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2017,Milk - Excluding Butter,269.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2018,Milk - Excluding Butter,278.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2019,Milk - Excluding Butter,293.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2020,Milk - Excluding Butter,298.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2021,Milk - Excluding Butter,300.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2022,Milk - Excluding Butter,306.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Poland,2023,Milk - Excluding Butter,312.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,Eggs,2.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2015,Milk - Excluding Butter,41.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2016,Milk - Excluding Butter,40.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2017,Milk - Excluding Butter,41.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2018,Milk - Excluding Butter,41.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2019,Milk - Excluding Butter,41.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2020,Milk - Excluding Butter,41.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2021,Milk - Excluding Butter,43.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2022,Milk - Excluding Butter,42.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2023,Milk - Excluding Butter,42.0,1000 t,FAOSTAT Food Balance Sheets (Losses),E
+Hungary,2015,Milk - Excluding Butter,41.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2016,Milk - Excluding Butter,40.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2017,Milk - Excluding Butter,41.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2018,Milk - Excluding Butter,41.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2019,Milk - Excluding Butter,41.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2020,Milk - Excluding Butter,41.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2021,Milk - Excluding Butter,43.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2022,Milk - Excluding Butter,42.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I
+Hungary,2023,Milk - Excluding Butter,42.0,1000 t,FAOSTAT Food Balance Sheets (Losses),I

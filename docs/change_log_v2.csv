@@ -1,0 +1,5 @@
+Step,Action,Rows_Affected,Rationale,Date
+2. Stream 1 Analysis,Computed 2015-2023 trends for European regions.,2283,Analyze regional loss percentage trends.,2026-12-17
+3. Stream 2 Analysis,Aggregated absolute V4 losses by year and commodity.,1933,Evaluate V4 national absolute loss tonnages.,2026-12-17
+4. Coverage Audit,Generated coverage audit based on status flags.,2283,Audit reporting completeness.,2026-12-17
+5. Visualization,Generated 5 PNG summary charts.,5,Visualization for project reporting.,2026-12-17

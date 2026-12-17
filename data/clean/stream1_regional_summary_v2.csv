@@ -1,0 +1,51 @@
+Region_Country,Year,Food_Loss_Value
+Eastern Europe,2015,4.5
+Eastern Europe,2016,4.3
+Eastern Europe,2017,4.2
+Eastern Europe,2018,4.6
+Eastern Europe,2019,4.8
+Eastern Europe,2020,4.6
+Eastern Europe,2021,4.7
+Eastern Europe,2022,4.6
+Eastern Europe,2023,4.6
+Eastern Europe,2024,4.7
+Europe,2015,6.3
+Europe,2016,6.0
+Europe,2017,6.1
+Europe,2018,6.3
+Europe,2019,6.4
+Europe,2020,6.3
+Europe,2021,6.3
+Europe,2022,6.3
+Europe,2023,6.3
+Europe,2024,6.4
+Southern Europe,2015,6.9
+Southern Europe,2016,6.8
+Southern Europe,2017,6.8
+Southern Europe,2018,7.0
+Southern Europe,2019,7.2
+Southern Europe,2020,7.2
+Southern Europe,2021,7.2
+Southern Europe,2022,7.2
+Southern Europe,2023,7.2
+Southern Europe,2024,7.3
+Western Europe,2015,6.3
+Western Europe,2016,6.2
+Western Europe,2017,6.5
+Western Europe,2018,6.6
+Western Europe,2019,6.5
+Western Europe,2020,6.5
+Western Europe,2021,6.5
+Western Europe,2022,6.5
+Western Europe,2023,6.5
+Western Europe,2024,6.6
+World,2015,14.24
+World,2016,13.959999999999999
+World,2017,13.919999999999998
+World,2018,14.4
+World,2019,14.7
+World,2020,14.680000000000001
+World,2021,14.680000000000001
+World,2022,14.66
+World,2023,14.680000000000001
+World,2024,14.9

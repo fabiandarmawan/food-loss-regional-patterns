@@ -1,0 +1,3 @@
+Step,Action,Rows_Affected,Rationale,Date
+1. Collection,Initial raw download (FAO SDG & FBS).,Total,Data provenance preservation.,2026-12-17
+2. Standardization,Mapped columns to unified tidy schema.,2283,Alignment for analytical consistency.,2026-12-17

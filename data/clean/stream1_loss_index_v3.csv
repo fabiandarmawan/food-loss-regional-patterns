@@ -1,0 +1,343 @@
+Region_Country,Year,Commodity_Group,Loss_Index,Indicator_Type,Source,Flag
+World,2015,Total,100.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+World,2016,Total,98.32,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+World,2017,Total,98.36,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+World,2018,Total,100.65,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+World,2019,Total,102.01,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+World,2020,Total,101.98,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+World,2021,Total,102.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+World,2022,Total,101.98,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+World,2023,Total,101.99,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Africa,2015,Total,,Index,FAO SDG 12.3.1a Food Loss Index,Missing value
+Africa,2016,Total,,Index,FAO SDG 12.3.1a Food Loss Index,Missing value
+Africa,2017,Total,,Index,FAO SDG 12.3.1a Food Loss Index,Missing value
+Africa,2018,Total,,Index,FAO SDG 12.3.1a Food Loss Index,Missing value
+Africa,2019,Total,,Index,FAO SDG 12.3.1a Food Loss Index,Missing value
+Africa,2020,Total,,Index,FAO SDG 12.3.1a Food Loss Index,Missing value
+Africa,2021,Total,,Index,FAO SDG 12.3.1a Food Loss Index,Missing value
+Africa,2022,Total,,Index,FAO SDG 12.3.1a Food Loss Index,Missing value
+Africa,2023,Total,,Index,FAO SDG 12.3.1a Food Loss Index,Missing value
+South America,2015,Total,100.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+South America,2016,Total,99.14,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+South America,2017,Total,98.94,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+South America,2018,Total,97.9,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+South America,2019,Total,99.29,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+South America,2020,Total,98.76,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+South America,2021,Total,98.77,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+South America,2022,Total,98.75,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+South America,2023,Total,98.76,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Oceania,2015,Total,100.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Oceania,2016,Total,99.52,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Oceania,2017,Total,99.34,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Oceania,2018,Total,102.29,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Oceania,2019,Total,104.83,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Oceania,2020,Total,104.74,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Oceania,2021,Total,104.76,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Oceania,2022,Total,104.74,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Oceania,2023,Total,104.75,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Western Africa,2015,Total,100.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Western Africa,2016,Total,99.75,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Western Africa,2017,Total,99.32,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Western Africa,2018,Total,102.65,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Western Africa,2019,Total,103.55,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Western Africa,2020,Total,103.66,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Western Africa,2021,Total,103.68,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Western Africa,2022,Total,103.66,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Western Africa,2023,Total,103.67,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Central America,2015,Total,100.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Central America,2016,Total,103.39,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Central America,2017,Total,105.82,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Central America,2018,Total,109.02,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Central America,2019,Total,111.03,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Central America,2020,Total,110.38,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Central America,2021,Total,110.4,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Central America,2022,Total,110.38,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Central America,2023,Total,110.39,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Eastern Africa,2015,Total,100.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Eastern Africa,2016,Total,98.87,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Eastern Africa,2017,Total,97.82,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Eastern Africa,2018,Total,100.48,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Eastern Africa,2019,Total,101.2,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Eastern Africa,2020,Total,101.66,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Eastern Africa,2021,Total,101.67,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Eastern Africa,2022,Total,101.65,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Eastern Africa,2023,Total,101.66,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Northern Africa,2015,Total,100.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Northern Africa,2016,Total,92.87,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Northern Africa,2017,Total,96.97,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Northern Africa,2018,Total,94.58,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Northern Africa,2019,Total,96.9,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Northern Africa,2020,Total,99.92,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Northern Africa,2021,Total,99.93,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Northern Africa,2022,Total,99.91,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Northern Africa,2023,Total,99.92,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Middle Africa,2015,Total,100.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Middle Africa,2016,Total,98.82,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Middle Africa,2017,Total,97.45,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Middle Africa,2018,Total,103.53,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Middle Africa,2019,Total,107.74,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Middle Africa,2020,Total,107.98,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Middle Africa,2021,Total,108.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Middle Africa,2022,Total,107.98,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Middle Africa,2023,Total,107.99,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Southern Africa,2015,Total,100.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Southern Africa,2016,Total,99.2,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Southern Africa,2017,Total,98.2,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Southern Africa,2018,Total,101.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Southern Africa,2019,Total,103.04,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Southern Africa,2020,Total,102.87,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Southern Africa,2021,Total,102.88,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Southern Africa,2022,Total,102.86,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Southern Africa,2023,Total,102.87,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Americas,2015,Total,,Index,FAO SDG 12.3.1a Food Loss Index,Missing value
+Americas,2016,Total,,Index,FAO SDG 12.3.1a Food Loss Index,Missing value
+Americas,2017,Total,,Index,FAO SDG 12.3.1a Food Loss Index,Missing value
+Americas,2018,Total,,Index,FAO SDG 12.3.1a Food Loss Index,Missing value
+Americas,2019,Total,,Index,FAO SDG 12.3.1a Food Loss Index,Missing value
+Americas,2020,Total,,Index,FAO SDG 12.3.1a Food Loss Index,Missing value
+Americas,2021,Total,,Index,FAO SDG 12.3.1a Food Loss Index,Missing value
+Americas,2022,Total,,Index,FAO SDG 12.3.1a Food Loss Index,Missing value
+Americas,2023,Total,,Index,FAO SDG 12.3.1a Food Loss Index,Missing value
+Northern America,2015,Total,100.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Northern America,2016,Total,101.52,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Northern America,2017,Total,103.71,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Northern America,2018,Total,106.56,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Northern America,2019,Total,108.55,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Northern America,2020,Total,110.25,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Northern America,2021,Total,110.26,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Northern America,2022,Total,110.24,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Northern America,2023,Total,110.25,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Caribbean,2015,Total,100.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Caribbean,2016,Total,98.91,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Caribbean,2017,Total,97.63,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Caribbean,2018,Total,102.19,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Caribbean,2019,Total,105.19,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Caribbean,2020,Total,104.93,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Caribbean,2021,Total,104.94,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Caribbean,2022,Total,104.92,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Caribbean,2023,Total,104.93,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Eastern Asia,2015,Total,100.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Eastern Asia,2016,Total,98.43,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Eastern Asia,2017,Total,93.54,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Eastern Asia,2018,Total,103.07,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Eastern Asia,2019,Total,108.53,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Eastern Asia,2020,Total,111.54,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Eastern Asia,2021,Total,111.55,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Eastern Asia,2022,Total,111.53,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Eastern Asia,2023,Total,111.54,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Southern Asia,2015,Total,100.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Southern Asia,2016,Total,96.56,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Southern Asia,2017,Total,95.67,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Southern Asia,2018,Total,95.61,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Southern Asia,2019,Total,95.08,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Southern Asia,2020,Total,94.54,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Southern Asia,2021,Total,94.56,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Southern Asia,2022,Total,94.54,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Southern Asia,2023,Total,94.55,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+South-eastern Asia,2015,Total,100.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+South-eastern Asia,2016,Total,97.3,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+South-eastern Asia,2017,Total,96.47,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+South-eastern Asia,2018,Total,99.94,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+South-eastern Asia,2019,Total,101.23,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+South-eastern Asia,2020,Total,99.67,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+South-eastern Asia,2021,Total,99.68,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+South-eastern Asia,2022,Total,99.66,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+South-eastern Asia,2023,Total,99.67,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Southern Europe,2015,Total,100.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Southern Europe,2016,Total,99.42,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Southern Europe,2017,Total,99.48,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Southern Europe,2018,Total,102.36,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Southern Europe,2019,Total,104.31,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Southern Europe,2020,Total,104.42,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Southern Europe,2021,Total,104.43,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Southern Europe,2022,Total,104.41,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Southern Europe,2023,Total,104.42,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Australia and New Zealand,2015,Total,100.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Australia and New Zealand,2016,Total,99.56,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Australia and New Zealand,2017,Total,99.52,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Australia and New Zealand,2018,Total,102.16,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Australia and New Zealand,2019,Total,104.58,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Australia and New Zealand,2020,Total,104.46,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Australia and New Zealand,2021,Total,104.47,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Australia and New Zealand,2022,Total,104.45,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Australia and New Zealand,2023,Total,104.46,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Melanesia,2015,Total,100.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Melanesia,2016,Total,99.11,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Melanesia,2017,Total,97.24,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Melanesia,2018,Total,103.6,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Melanesia,2019,Total,107.68,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Melanesia,2020,Total,107.98,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Melanesia,2021,Total,108.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Melanesia,2022,Total,107.98,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Melanesia,2023,Total,107.99,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Micronesia,2015,Total,100.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Micronesia,2016,Total,98.15,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Micronesia,2017,Total,96.67,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Micronesia,2018,Total,102.98,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Micronesia,2019,Total,106.21,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Micronesia,2020,Total,106.58,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Micronesia,2021,Total,106.59,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Micronesia,2022,Total,106.57,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Micronesia,2023,Total,106.58,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Polynesia,2015,Total,100.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Polynesia,2016,Total,98.29,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Polynesia,2017,Total,96.97,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Polynesia,2018,Total,107.57,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Polynesia,2019,Total,112.24,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Polynesia,2020,Total,112.66,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Polynesia,2021,Total,112.68,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Polynesia,2022,Total,112.66,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Polynesia,2023,Total,112.67,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Central Asia and Southern Asia,2015,Total,100.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Central Asia and Southern Asia,2016,Total,96.69,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Central Asia and Southern Asia,2017,Total,95.73,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Central Asia and Southern Asia,2018,Total,95.92,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Central Asia and Southern Asia,2019,Total,95.58,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Central Asia and Southern Asia,2020,Total,95.04,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Central Asia and Southern Asia,2021,Total,95.06,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Central Asia and Southern Asia,2022,Total,95.04,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Central Asia and Southern Asia,2023,Total,95.05,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Asia,2015,Total,100.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Asia,2016,Total,96.83,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Asia,2017,Total,95.67,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Asia,2018,Total,98.41,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Asia,2019,Total,99.26,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Asia,2020,Total,98.52,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Asia,2021,Total,98.54,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Asia,2022,Total,98.52,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Asia,2023,Total,98.53,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Central Asia,2015,Total,100.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Central Asia,2016,Total,98.84,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Central Asia,2017,Total,96.69,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Central Asia,2018,Total,100.99,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Central Asia,2019,Total,103.96,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Central Asia,2020,Total,103.33,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Central Asia,2021,Total,103.35,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Central Asia,2022,Total,103.33,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Central Asia,2023,Total,103.34,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Western Asia,2015,Total,100.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Western Asia,2016,Total,95.24,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Western Asia,2017,Total,92.74,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Western Asia,2018,Total,108.46,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Western Asia,2019,Total,114.37,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Western Asia,2020,Total,114.15,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Western Asia,2021,Total,114.17,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Western Asia,2022,Total,114.15,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Western Asia,2023,Total,114.16,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Europe,2015,Total,100.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Europe,2016,Total,96.14,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Europe,2017,Total,96.89,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Europe,2018,Total,100.45,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Europe,2019,Total,101.67,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Europe,2020,Total,101.01,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Europe,2021,Total,101.02,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Europe,2022,Total,101.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Europe,2023,Total,101.01,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Eastern Europe,2015,Total,100.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Eastern Europe,2016,Total,95.08,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Eastern Europe,2017,Total,93.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Eastern Europe,2018,Total,100.99,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Eastern Europe,2019,Total,105.24,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Eastern Europe,2020,Total,102.13,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Eastern Europe,2021,Total,102.15,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Eastern Europe,2022,Total,102.13,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Eastern Europe,2023,Total,102.14,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Northern Europe,2015,Total,100.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Northern Europe,2016,Total,91.12,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Northern Europe,2017,Total,90.97,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Northern Europe,2018,Total,91.81,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Northern Europe,2019,Total,90.96,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Northern Europe,2020,Total,91.53,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Northern Europe,2021,Total,91.55,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Northern Europe,2022,Total,91.53,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Northern Europe,2023,Total,91.54,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Western Europe,2015,Total,100.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Western Europe,2016,Total,98.31,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Western Europe,2017,Total,102.95,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Western Europe,2018,Total,104.73,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Western Europe,2019,Total,103.97,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Western Europe,2020,Total,104.2,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Western Europe,2021,Total,104.22,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Western Europe,2022,Total,104.2,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Western Europe,2023,Total,104.21,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Least Developed Countries (LDCs),2015,Total,100.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Least Developed Countries (LDCs),2016,Total,97.83,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Least Developed Countries (LDCs),2017,Total,97.69,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Least Developed Countries (LDCs),2018,Total,100.51,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Least Developed Countries (LDCs),2019,Total,102.43,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Least Developed Countries (LDCs),2020,Total,103.05,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Least Developed Countries (LDCs),2021,Total,103.07,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Least Developed Countries (LDCs),2022,Total,103.05,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Least Developed Countries (LDCs),2023,Total,103.06,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Sub-Saharan Africa,2015,Total,100.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Sub-Saharan Africa,2016,Total,99.32,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Sub-Saharan Africa,2017,Total,98.54,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Sub-Saharan Africa,2018,Total,102.01,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Sub-Saharan Africa,2019,Total,103.44,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Sub-Saharan Africa,2020,Total,103.63,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Sub-Saharan Africa,2021,Total,103.65,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Sub-Saharan Africa,2022,Total,103.63,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Sub-Saharan Africa,2023,Total,103.64,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Latin America and the Caribbean,2015,Total,100.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Latin America and the Caribbean,2016,Total,99.74,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Latin America and the Caribbean,2017,Total,99.88,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Latin America and the Caribbean,2018,Total,99.65,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Latin America and the Caribbean,2019,Total,101.19,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Latin America and the Caribbean,2020,Total,100.65,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Latin America and the Caribbean,2021,Total,100.66,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Latin America and the Caribbean,2022,Total,100.64,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Latin America and the Caribbean,2023,Total,100.65,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Land Locked Developing Countries (LLDCs),2015,Total,100.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Land Locked Developing Countries (LLDCs),2016,Total,99.16,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Land Locked Developing Countries (LLDCs),2017,Total,97.96,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Land Locked Developing Countries (LLDCs),2018,Total,102.98,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Land Locked Developing Countries (LLDCs),2019,Total,104.84,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Land Locked Developing Countries (LLDCs),2020,Total,104.58,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Land Locked Developing Countries (LLDCs),2021,Total,104.6,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Land Locked Developing Countries (LLDCs),2022,Total,104.58,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Land Locked Developing Countries (LLDCs),2023,Total,104.59,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Northern America and Europe,2015,Total,100.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Northern America and Europe,2016,Total,99.47,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Northern America and Europe,2017,Total,101.12,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Northern America and Europe,2018,Total,104.24,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Northern America and Europe,2019,Total,105.94,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Northern America and Europe,2020,Total,106.74,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Northern America and Europe,2021,Total,106.76,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Northern America and Europe,2022,Total,106.74,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Northern America and Europe,2023,Total,106.75,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Oceania (excluding Australia and New Zealand),2015,Total,100.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Oceania (excluding Australia and New Zealand),2016,Total,99.06,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Oceania (excluding Australia and New Zealand),2017,Total,97.22,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Oceania (excluding Australia and New Zealand),2018,Total,103.74,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Oceania (excluding Australia and New Zealand),2019,Total,107.83,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Oceania (excluding Australia and New Zealand),2020,Total,108.13,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Oceania (excluding Australia and New Zealand),2021,Total,108.15,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Oceania (excluding Australia and New Zealand),2022,Total,108.13,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Oceania (excluding Australia and New Zealand),2023,Total,108.14,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Small Island Developing States (SIDS),2015,Total,100.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Small Island Developing States (SIDS),2016,Total,98.97,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Small Island Developing States (SIDS),2017,Total,97.58,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Small Island Developing States (SIDS),2018,Total,102.51,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Small Island Developing States (SIDS),2019,Total,105.75,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Small Island Developing States (SIDS),2020,Total,105.63,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Small Island Developing States (SIDS),2021,Total,105.65,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Small Island Developing States (SIDS),2022,Total,105.63,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Small Island Developing States (SIDS),2023,Total,105.64,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Western Asia and Northern Africa,2015,Total,100.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Western Asia and Northern Africa,2016,Total,93.99,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Western Asia and Northern Africa,2017,Total,94.98,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Western Asia and Northern Africa,2018,Total,101.12,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Western Asia and Northern Africa,2019,Total,105.13,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Western Asia and Northern Africa,2020,Total,106.62,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Western Asia and Northern Africa,2021,Total,106.64,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Western Asia and Northern Africa,2022,Total,106.62,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Western Asia and Northern Africa,2023,Total,106.63,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Eastern Asia and South-eastern Asia,2015,Total,100.0,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Eastern Asia and South-eastern Asia,2016,Total,97.39,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Eastern Asia and South-eastern Asia,2017,Total,96.22,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Eastern Asia and South-eastern Asia,2018,Total,100.21,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Eastern Asia and South-eastern Asia,2019,Total,101.87,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Eastern Asia and South-eastern Asia,2020,Total,100.7,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Eastern Asia and South-eastern Asia,2021,Total,100.71,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Eastern Asia and South-eastern Asia,2022,Total,100.69,Index,FAO SDG 12.3.1a Food Loss Index,Official value
+Eastern Asia and South-eastern Asia,2023,Total,100.7,Index,FAO SDG 12.3.1a Food Loss Index,Official value
